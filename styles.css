@@ -1,0 +1,89 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #000000, #be3489,#000000);
+}
+
+.login-container {
+    background-color: #940a68,#000000;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0,2);
+    width: 300px;
+}
+
+.login-form h2 {
+    text-align:center;
+    margin-bottom: 20px;
+    color: #000000;
+
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #000000;
+    border-radius: 8px;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    background: #c1699e;
+    color: rgb(0, 0, 0);
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.login-form button:hover {
+    background: #e76db2;
+}
+
+.btn-login{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #dda2db;
+    color: rgb(246, 119, 189);
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 10px;
+}
+.btn-register{
+    background: linear-gradient(to right, #ff4d8d, #ff7eb3);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 40px;
+    cursor: pointer;
+    width: 220px;
+}
+
+.btn-recover{
+    background: linear-gradient(to right, #7b2ff7, #c471ed);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 40px;
+    cursor: pointer;
+    width: 220px;
+}
